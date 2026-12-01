@@ -1,128 +1,631 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en" class="scroll-smooth">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>HUNANIMA - Machines Agricoles Simples</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZABOMB OFFICIAL LLC | Brand Strategy, Creative Direction &amp; Enterprise Solutions</title>
+  <meta name="description" content="Private independent enterprise and creative studio based in Alpharetta, Georgia, delivering brand strategy, digital products, and tailored business solutions." />
+
+  <!-- Google Fonts: Syne & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            alabaster: '#FBF9F5',
+            inkCharcoal: '#171717',
+            stoneSurface: '#F2EFE9',
+            vermilion: {
+              DEFAULT: '#D94E28',
+              light: '#EE6B47',
+              dark: '#B23A18',
+            },
+            forestPine: '#1E4D3B',
+          },
+          fontFamily: {
+            heading: ['"Syne"', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            'vermilion-glow': '0 0 40px -10px rgba(217, 78, 40, 0.35)',
+            'card-editorial': '0 20px 40px -12px rgba(23, 23, 23, 0.11)',
+          }
+        }
+      }
+    }
+  </script>
+
   <style>
     body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background-color: #fefefe;
-      color: #333;
+      background-color: #FBF9F5;
+      color: #171717;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
     }
-    header {
-      background-color: #2e7d32; /* Vert foncé */
-      color: #fdd835; /* Jaune vif */
-      padding: 20px;
-      text-align: center;
+
+    .editorial-gradient-text {
+      background: linear-gradient(135deg, #D94E28 0%, #1E4D3B 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
     }
-    header h1 {
-      margin: 0;
-      font-size: 2.5em;
-    }
-    header p {
-      margin: 5px 0 0;
-      font-size: 1.2em;
-    }
-    nav {
-      background-color: #fdd835;
-      padding: 10px;
-      text-align: center;
-    }
-    nav a {
-      margin: 0 15px;
-      text-decoration: none;
-      font-weight: bold;
-      color: #2e7d32;
-    }
-    .hero {
-      background: url('https://i.pinimg.com/550x/a9/df/51/a9df5172829f8c05f5b92f97553d41ae.jpg') no-repeat center center/cover;
-      height: 350px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: white;
-      text-shadow: 2px 2px 4px #000;
-      font-size: 2em;
-    }
-    section {
-      padding: 50px 20px;
-      text-align: center;
-    }
-    section h2 {
-      color: #2e7d32;
-      margin-bottom: 20px;
-    }
-    .gallery {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 20px;
-    }
-    .gallery img {
-      width: 280px;
-      height: 180px;
-      object-fit: cover;
-      border-radius: 8px;
-      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-    }
-    footer {
-      background-color: #2e7d32;
-      color: #fff;
-      text-align: center;
-      padding: 20px;
-    }
-    footer p {
-      margin: 5px 0;
+
+    .glass-panel-editorial {
+      background: rgba(251, 249, 245, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(23, 23, 23, 0.14);
     }
   </style>
 </head>
-<body>
+<body class="antialiased selection:bg-vermilion selection:text-white">
 
-  <header>
-    <h1>HUNANIMA</h1>
-    <p>Machines Agricoles Simples et Fiables</p>
+  <!-- STICKY NAVIGATION HEADER -->
+  <header id="navbar" class="fixed top-0 inset-x-0 z-50 transition-all duration-300 border-b border-inkCharcoal/10 bg-alabaster/95 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Identity -->
+        <a href="#hero" class="flex items-center gap-3.5 group">
+          <div class="w-10 h-10 rounded-full border border-vermilion/50 bg-inkCharcoal flex items-center justify-center shadow-vermilion-glow group-hover:border-forestPine transition-colors">
+            <svg class="w-5 h-5 text-vermilion-light" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="2"/>
+              <path d="M12 4V20M4 12H20" stroke="#FBF9F5" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div>
+            <span class="block font-heading text-base sm:text-lg font-extrabold tracking-wider text-inkCharcoal leading-none">ZABOMB OFFICIAL</span>
+            <span class="block text-[10px] uppercase tracking-[0.24em] text-vermilion font-bold mt-1">LLC &bull; Brand &amp; Enterprise Studio</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-inkCharcoal/80">
+          <a href="#gallery" class="hover:text-vermilion transition-colors">Showcase</a>
+          <a href="#focus" class="hover:text-vermilion transition-colors">Capabilities</a>
+          <a href="#studio" class="hover:text-vermilion transition-colors">Alpharetta Hub</a>
+          <a href="#contact" class="hover:text-vermilion transition-colors">Contact</a>
+        </nav>
+
+        <!-- Primary CTA -->
+        <div class="hidden sm:flex items-center gap-4">
+          <a href="tel:+15393071261" class="hidden lg:flex items-center gap-1.5 text-xs text-inkCharcoal/75 hover:text-inkCharcoal transition-colors tabular-nums font-semibold">
+            <i data-lucide="phone" class="w-3.5 h-3.5 text-vermilion"></i>
+            +1 (539) 307-1261
+          </a>
+          <a href="#contact" class="px-5 py-2.5 rounded-full bg-vermilion hover:bg-vermilion-dark text-white font-semibold text-xs uppercase tracking-widest transition-all shadow-md hover:shadow-vermilion-glow">
+            Start Project
+          </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden p-2 rounded-lg text-inkCharcoal hover:text-vermilion border border-inkCharcoal/20">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden bg-alabaster border-b border-inkCharcoal/15 px-6 py-5 space-y-4 shadow-lg">
+      <a href="#gallery" class="block text-sm font-medium text-inkCharcoal hover:text-vermilion">Studio Showcase</a>
+      <a href="#focus" class="block text-sm font-medium text-inkCharcoal hover:text-vermilion">Core Capabilities</a>
+      <a href="#studio" class="block text-sm font-medium text-inkCharcoal hover:text-vermilion">Alpharetta Office</a>
+      <a href="#contact" class="block text-sm font-medium text-inkCharcoal hover:text-vermilion">Inquiries &amp; Contact</a>
+      <div class="pt-3 border-t border-inkCharcoal/15 flex flex-col gap-2">
+        <a href="tel:+15393071261" class="text-xs text-inkCharcoal/80 font-medium">+1 (539) 307-1261</a>
+        <a href="mailto:contact@zabombofficial.org" class="text-xs text-vermilion font-semibold">contact@zabombofficial.org</a>
+      </div>
+    </div>
   </header>
 
-  <nav>
-    <a href="#about">À propos</a>
-    <a href="#gallery">Galerie</a>
-    <a href="#contact">Contact</a>
-  </nav>
+  <main>
+    <!-- ===================================================================== -->
+    <!-- SECTION 1: HERO & VISUAL SHOWCASE                                     -->
+    <!-- ===================================================================== -->
+    <section id="hero" class="relative pt-32 pb-20 lg:pt-40 lg:pb-28 overflow-hidden bg-alabaster">
+      <div class="absolute top-1/4 right-0 w-96 h-96 rounded-full bg-vermilion/12 blur-[120px] pointer-events-none"></div>
+      <div class="absolute bottom-0 left-10 w-80 h-80 rounded-full bg-forestPine/10 blur-[110px] pointer-events-none"></div>
 
-  <div class="hero">
-    <p>Votre partenaire pour des machines agricoles durables</p>
-  </div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          
+          <!-- Left Text Column -->
+          <div class="lg:col-span-6 space-y-6">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-inkCharcoal/15 bg-white text-xs uppercase tracking-[0.2em] text-vermilion font-bold shadow-sm">
+              <span class="w-2 h-2 rounded-full bg-forestPine animate-pulse"></span>
+              Alpharetta, Georgia &bull; Private Independent
+            </div>
 
-  <section id="about">
-    <h2>À propos de nous</h2>
-    <p>
-      Chez <strong>HUNANIMA</strong>, nous nous spécialisons dans la fabrication et la distribution de 
-      <strong>machines agricoles simples</strong> pour faciliter le travail des agriculteurs. 
-      Nos solutions combinent <em>durabilité, efficacité et innovation</em> afin de répondre aux besoins de toutes les exploitations.
-    </p>
-  </section>
+            <h1 class="font-heading text-4xl sm:text-5xl lg:text-[52px] font-extrabold leading-[1.08] tracking-tight text-inkCharcoal">
+              Bold Ideas &amp; <span class="editorial-gradient-text">Modern Enterprise</span> Execution.
+            </h1>
 
-  <section id="gallery">
-    <h2>Nos Machines</h2>
-    <div class="gallery">
-      <img src="http://ogden_images.s3.amazonaws.com/www.motherearthnews.com/images/2014/11/22234423/Boaz-Mini-Combine-jpg.jpg" alt="Mini moissonneuse">
-      <img src="https://krs-agro.ru/products/zagotovka_kormov/elho/19/7.jpg" alt="Machine agricole">
-      <img src="https://img.mod-network.net/files/images/6218ac69d37fb/SimpleFarmSilov1000_6222.jpg" alt="Équipement agricole simple">
+            <p class="text-base sm:text-lg text-inkCharcoal/75 max-w-xl leading-relaxed">
+              <strong class="text-inkCharcoal font-semibold">ZABOMB OFFICIAL LLC</strong> operates out of Alpharetta, Georgia, delivering adaptable commercial initiatives, creative brand direction, and tailored client solutions.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a href="#contact" class="inline-flex items-center gap-2 px-7 py-4 rounded-full bg-vermilion hover:bg-vermilion-dark text-white font-semibold text-xs uppercase tracking-wider transition-all shadow-md hover:shadow-vermilion-glow">
+                Get in Touch
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+              <a href="#gallery" class="inline-flex items-center gap-2 px-7 py-4 rounded-full border border-inkCharcoal/25 hover:border-vermilion bg-white text-inkCharcoal font-semibold text-xs uppercase tracking-wider transition-all">
+                View Showcase
+                <i data-lucide="compass" class="w-4 h-4 text-vermilion"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Image Column -->
+          <div class="lg:col-span-6">
+            <div class="relative rounded-3xl overflow-hidden border border-inkCharcoal/15 shadow-2xl group">
+              <img 
+                src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1000&q=85" 
+                alt="Architectural modern workspace and creative studio environment" 
+                class="w-full h-[440px] sm:h-[500px] object-cover object-center group-hover:scale-105 transition-transform duration-700"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-inkCharcoal/75 via-transparent to-transparent"></div>
+              
+              <div class="absolute bottom-6 left-6 right-6 p-5 glass-panel-editorial rounded-2xl flex items-center justify-between">
+                <div>
+                  <span class="text-[11px] uppercase tracking-widest text-vermilion font-bold block">Alpharetta Location</span>
+                  <span class="font-heading text-base sm:text-lg font-bold text-inkCharcoal">11175 Cicero Dr Ste 100, Alpharetta, GA</span>
+                </div>
+                <div class="w-10 h-10 rounded-full bg-inkCharcoal text-vermilion-light flex items-center justify-center shrink-0">
+                  <i data-lucide="sparkles" class="w-5 h-5"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 2: VISUAL GALLERY (LIGHTBOX CAPABLE)                          -->
+    <!-- ===================================================================== -->
+    <section id="gallery" class="py-20 bg-stoneSurface border-y border-inkCharcoal/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="max-w-2xl mb-12">
+          <span class="text-xs uppercase tracking-[0.25em] text-vermilion font-bold">01 / Visual Showcase</span>
+          <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-inkCharcoal mt-1">
+            Strategy, Design &amp; Operations
+          </h2>
+          <p class="text-inkCharcoal/70 text-sm sm:text-base mt-2">
+            Select any photograph below to open the full-resolution viewer.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          
+          <!-- Card 1 -->
+          <div class="group relative rounded-2xl overflow-hidden border border-inkCharcoal/15 shadow-card-editorial cursor-pointer lightbox-trigger" data-img="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=85" data-title="Strategic Planning & Collaborative Execution">
+            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=85" alt="Team strategy planning session around table" class="w-full h-72 object-cover group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-inkCharcoal/85 via-inkCharcoal/20 to-transparent opacity-85 group-hover:opacity-95 transition-opacity"></div>
+            <div class="absolute bottom-5 left-5 right-5 text-white">
+              <span class="text-[10px] uppercase tracking-widest text-vermilion-light font-bold">Strategy</span>
+              <h3 class="font-heading text-xl font-bold mt-0.5">Collaborative Advisory</h3>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="group relative rounded-2xl overflow-hidden border border-inkCharcoal/15 shadow-card-editorial cursor-pointer lightbox-trigger" data-img="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=1200&q=85" data-title="Commercial Operations & Growth Systems">
+            <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=800&q=85" alt="Business operations review and presentation" class="w-full h-72 object-cover group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-inkCharcoal/85 via-inkCharcoal/20 to-transparent opacity-85 group-hover:opacity-95 transition-opacity"></div>
+            <div class="absolute bottom-5 left-5 right-5 text-white">
+              <span class="text-[10px] uppercase tracking-widest text-vermilion-light font-bold">Operations</span>
+              <h3 class="font-heading text-xl font-bold mt-0.5">Commercial Execution</h3>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="group relative rounded-2xl overflow-hidden border border-inkCharcoal/15 shadow-card-editorial cursor-pointer lightbox-trigger" data-img="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=85" data-title="Creative Direction & Brand Partnerships">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=85" alt="Creative team working together in studio" class="w-full h-72 object-cover group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-inkCharcoal/85 via-inkCharcoal/20 to-transparent opacity-85 group-hover:opacity-95 transition-opacity"></div>
+            <div class="absolute bottom-5 left-5 right-5 text-white">
+              <span class="text-[10px] uppercase tracking-widest text-vermilion-light font-bold">Partnerships</span>
+              <h3 class="font-heading text-xl font-bold mt-0.5">Creative &amp; Brand Ventures</h3>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 3: INTERACTIVE FOCUS PILLARS                                  -->
+    <!-- ===================================================================== -->
+    <section id="focus" class="py-20 bg-alabaster">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="max-w-2xl mb-12">
+          <span class="text-xs uppercase tracking-[0.25em] text-forestPine font-bold">02 / Core Focus</span>
+          <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-inkCharcoal mt-1">
+            Tailored Business &amp; Studio Pillars
+          </h2>
+          <p class="text-inkCharcoal/70 text-sm sm:text-base mt-2">
+            Select a focus area below to explore how we support partners and clients.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          
+          <!-- Left Tabs -->
+          <div class="lg:col-span-5 space-y-3">
+            <button type="button" data-focus="0" class="focus-tab w-full text-left p-5 rounded-2xl border border-vermilion bg-white shadow-sm transition-all flex items-center justify-between group">
+              <div>
+                <span class="text-[10px] uppercase tracking-widest text-vermilion font-bold">Pillar I</span>
+                <h3 class="font-heading text-xl font-bold text-inkCharcoal mt-0.5">Brand &amp; Creative Direction</h3>
+              </div>
+              <i data-lucide="chevron-right" class="w-5 h-5 text-vermilion"></i>
+            </button>
+
+            <button type="button" data-focus="1" class="focus-tab w-full text-left p-5 rounded-2xl border border-inkCharcoal/15 bg-white/70 hover:border-vermilion/60 transition-all flex items-center justify-between group">
+              <div>
+                <span class="text-[10px] uppercase tracking-widest text-inkCharcoal/50 group-hover:text-vermilion font-bold">Pillar II</span>
+                <h3 class="font-heading text-xl font-bold text-inkCharcoal mt-0.5">Commercial &amp; Venture Support</h3>
+              </div>
+              <i data-lucide="chevron-right" class="w-5 h-5 text-inkCharcoal/40 group-hover:text-vermilion"></i>
+            </button>
+
+            <button type="button" data-focus="2" class="focus-tab w-full text-left p-5 rounded-2xl border border-inkCharcoal/15 bg-white/70 hover:border-vermilion/60 transition-all flex items-center justify-between group">
+              <div>
+                <span class="text-[10px] uppercase tracking-widest text-inkCharcoal/50 group-hover:text-vermilion font-bold">Pillar III</span>
+                <h3 class="font-heading text-xl font-bold text-inkCharcoal mt-0.5">Client Advisory &amp; Fulfillment</h3>
+              </div>
+              <i data-lucide="chevron-right" class="w-5 h-5 text-inkCharcoal/40 group-hover:text-vermilion"></i>
+            </button>
+          </div>
+
+          <!-- Right Display Card with Image & Details -->
+          <div class="lg:col-span-7 bg-white rounded-3xl border border-inkCharcoal/15 p-8 shadow-card-editorial relative overflow-hidden">
+            <div id="focus-content" class="space-y-6">
+              <img id="focus-img" src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1000&q=85" alt="Brand & Creative Direction" class="w-full h-64 object-cover rounded-2xl border border-inkCharcoal/10">
+              <div>
+                <span id="focus-tag" class="text-xs uppercase tracking-widest text-vermilion font-bold">Brand &amp; Creative Direction</span>
+                <h3 id="focus-title" class="font-heading text-2xl sm:text-3xl font-extrabold text-inkCharcoal mt-1">Distinctive Identity &amp; Modern Presentation</h3>
+              </div>
+              <p id="focus-desc" class="text-inkCharcoal/75 text-sm sm:text-base leading-relaxed">
+                Crafting clear visual positioning, cohesive messaging, and adaptable brand assets designed for contemporary commercial environments.
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 4: ALPHARETTA HUB & OPERATING STANDARDS                      -->
+    <!-- ===================================================================== -->
+    <section id="studio" class="py-20 bg-stoneSurface border-y border-inkCharcoal/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span class="text-xs uppercase tracking-[0.25em] text-vermilion font-bold">03 / Regional Presence</span>
+          <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-inkCharcoal mt-1">
+            Alpharetta Hub &amp; Standards
+          </h2>
+          <p class="text-inkCharcoal/70 text-sm sm:text-base mt-2">
+            Based in North Fulton County, Georgia with direct client communication.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="rounded-2xl border border-inkCharcoal/15 bg-white p-6 flex flex-col justify-between">
+            <div>
+              <div class="w-10 h-10 rounded-full bg-inkCharcoal text-vermilion-light flex items-center justify-center mb-4">
+                <i data-lucide="map-pin" class="w-5 h-5"></i>
+              </div>
+              <h3 class="font-heading text-xl font-bold text-inkCharcoal">Office Address</h3>
+              <p class="text-sm text-inkCharcoal/75 mt-2">
+                11175 Cicero Dr Ste 100<br>Alpharetta, GA 30022-1179, United States
+              </p>
+            </div>
+            <div class="pt-6 mt-6 border-t border-inkCharcoal/10 text-xs text-forestPine font-bold uppercase tracking-wider">
+              Alpharetta, Georgia
+            </div>
+          </div>
+
+          <div class="rounded-2xl border border-inkCharcoal/15 bg-white p-6 flex flex-col justify-between">
+            <div>
+              <div class="w-10 h-10 rounded-full bg-inkCharcoal text-vermilion-light flex items-center justify-center mb-4">
+                <i data-lucide="shield-check" class="w-5 h-5"></i>
+              </div>
+              <h3 class="font-heading text-xl font-bold text-inkCharcoal">Private Independent</h3>
+              <p class="text-sm text-inkCharcoal/75 mt-2">
+                Independent operational structure built on direct accountability, clarity, and responsive execution.
+              </p>
+            </div>
+            <div class="pt-6 mt-6 border-t border-inkCharcoal/10 text-xs text-forestPine font-bold uppercase tracking-wider">
+              Direct Ownership
+            </div>
+          </div>
+
+          <div class="rounded-2xl border border-inkCharcoal/15 bg-white p-6 flex flex-col justify-between">
+            <div>
+              <div class="w-10 h-10 rounded-full bg-inkCharcoal text-vermilion-light flex items-center justify-center mb-4">
+                <i data-lucide="message-square" class="w-5 h-5"></i>
+              </div>
+              <h3 class="font-heading text-xl font-bold text-inkCharcoal">Direct Client Desk</h3>
+              <p class="text-sm text-inkCharcoal/75 mt-2">
+                Prompt responses via phone and email for project inquiries, partnerships, and general correspondence.
+              </p>
+            </div>
+            <div class="pt-6 mt-6 border-t border-inkCharcoal/10 text-xs text-forestPine font-bold uppercase tracking-wider">
+              Direct Desk Access
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 5: CONTACT & INQUIRY FORM                                     -->
+    <!-- ===================================================================== -->
+    <section id="contact" class="py-20 bg-alabaster relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+          
+          <!-- Left Info Column -->
+          <div class="lg:col-span-5 space-y-6">
+            <div>
+              <span class="text-xs uppercase tracking-[0.25em] text-vermilion font-bold">04 / Client Desk</span>
+              <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-inkCharcoal mt-1">
+                Start a Conversation.
+              </h2>
+              <p class="text-inkCharcoal/75 text-sm sm:text-base mt-2 leading-relaxed">
+                Reach out to ZABOMB OFFICIAL LLC for project inquiries, collaboration opportunities, or direct support.
+              </p>
+            </div>
+
+            <div class="space-y-4">
+              <div class="p-4 rounded-2xl bg-white border border-inkCharcoal/15 flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-full bg-inkCharcoal text-vermilion-light flex items-center justify-center">
+                    <i data-lucide="mail" class="w-5 h-5"></i>
+                  </div>
+                  <div>
+                    <span class="text-[10px] uppercase tracking-wider text-inkCharcoal/60 block">Email Address</span>
+                    <a href="mailto:contact@zabombofficial.org" class="text-inkCharcoal font-semibold text-sm hover:text-vermilion break-all">
+                      contact@zabombofficial.org
+                    </a>
+                  </div>
+                </div>
+                <button type="button" id="copy-email-btn" title="Copy Email" class="p-2 rounded-lg border border-inkCharcoal/15 hover:border-vermilion text-inkCharcoal/70 hover:text-vermilion transition-colors">
+                  <i data-lucide="copy" class="w-4 h-4"></i>
+                </button>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-white border border-inkCharcoal/15 flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-inkCharcoal text-vermilion-light flex items-center justify-center">
+                  <i data-lucide="phone" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <span class="text-[10px] uppercase tracking-wider text-inkCharcoal/60 block">Direct Phone</span>
+                  <a href="tel:+15393071261" class="text-inkCharcoal font-semibold text-base hover:text-vermilion tabular-nums">
+                    +1 (539) 307-1261
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Form Column -->
+          <div class="lg:col-span-7">
+            <div class="rounded-3xl border border-inkCharcoal/15 bg-white p-8 shadow-card-editorial">
+              <h3 class="font-heading text-2xl font-extrabold text-inkCharcoal mb-2">Direct Inquiry</h3>
+              <p class="text-xs text-inkCharcoal/60 mb-6">Sent directly to ZABOMB OFFICIAL LLC.</p>
+
+              <form id="inquiry-form" class="space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="name" class="block text-xs uppercase tracking-wider text-inkCharcoal/75 font-bold mb-1.5">Your Name *</label>
+                    <input type="text" id="name" required placeholder="e.g., Devon Brooks" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-inkCharcoal/15 text-inkCharcoal text-sm placeholder-inkCharcoal/35 focus:outline-none focus:border-vermilion">
+                  </div>
+                  <div>
+                    <label for="email" class="block text-xs uppercase tracking-wider text-inkCharcoal/75 font-bold mb-1.5">Email Address *</label>
+                    <input type="email" id="email" required placeholder="name@domain.com" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-inkCharcoal/15 text-inkCharcoal text-sm placeholder-inkCharcoal/35 focus:outline-none focus:border-vermilion">
+                  </div>
+                </div>
+
+                <div>
+                  <label for="message" class="block text-xs uppercase tracking-wider text-inkCharcoal/75 font-bold mb-1.5">Message &amp; Project Details *</label>
+                  <textarea id="message" rows="4" required placeholder="Tell us about your inquiry, timeline, or how we can help..." class="w-full px-4 py-3 rounded-xl bg-alabaster border border-inkCharcoal/15 text-inkCharcoal text-sm placeholder-inkCharcoal/35 focus:outline-none focus:border-vermilion"></textarea>
+                </div>
+
+                <button type="submit" class="w-full py-3.5 rounded-full bg-vermilion hover:bg-vermilion-dark text-white font-semibold text-xs uppercase tracking-widest transition-all shadow-md flex items-center justify-center gap-2">
+                  <span>Send Inquiry</span>
+                  <i data-lucide="send" class="w-4 h-4"></i>
+                </button>
+              </form>
+
+              <!-- Success State -->
+              <div id="form-success" class="hidden text-center py-8 space-y-3">
+                <div class="w-12 h-12 rounded-full bg-vermilion/15 border border-vermilion flex items-center justify-center text-vermilion mx-auto">
+                  <i data-lucide="check" class="w-6 h-6"></i>
+                </div>
+                <h4 class="font-heading text-2xl font-extrabold text-inkCharcoal">Inquiry Prepared</h4>
+                <p class="text-xs text-inkCharcoal/75 max-w-sm mx-auto">
+                  Thank you, <span id="confirm-name" class="font-semibold text-inkCharcoal"></span>. Your message has been formatted for <span class="text-vermilion font-semibold">contact@zabombofficial.org</span>.
+                </p>
+                <div class="pt-2">
+                  <a id="mailto-fallback" href="mailto:contact@zabombofficial.org" class="px-6 py-2.5 rounded-full bg-vermilion text-white text-xs font-semibold uppercase tracking-wider inline-block">
+                    Open in Mail Client
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-inkCharcoal text-alabaster/75 py-12 text-xs border-t border-vermilion/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 border-b border-white/10">
+        <div>
+          <span class="font-heading text-lg font-extrabold text-white block">ZABOMB OFFICIAL LLC</span>
+          <span class="text-[10px] uppercase tracking-widest text-vermilion-light block mt-0.5">Private Independent &bull; Alpharetta, GA</span>
+        </div>
+        <div class="text-center md:text-right">
+          <p>11175 Cicero Dr Ste 100, Alpharetta, GA 30022-1179</p>
+          <p class="mt-1">Email: <a href="mailto:contact@zabombofficial.org" class="text-vermilion-light hover:underline">contact@zabombofficial.org</a> | Phone: <a href="tel:+15393071261" class="text-white hover:underline tabular-nums">+1 (539) 307-1261</a></p>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-alabaster/50">
+        <p>&copy; <span id="current-year"></span> ZABOMB OFFICIAL LLC. All Rights Reserved.</p>
+        <p>Private independent establishment.</p>
+      </div>
     </div>
-  </section>
-
-  <section id="contact">
-    <h2>Contactez-nous</h2>
-    <p><strong>Email :</strong> admin@tyusex.shop</p>
-    <p><strong>Téléphone :</strong> +33 7 38 50 26 36</p>
-    <p><strong>Adresse :</strong> Avenue Baratier, Montmorency, 95160, France</p>
-  </section>
-
-  <footer>
-    <p>&copy; 2025 HUNANIMA - Tous droits réservés.</p>
   </footer>
 
+  <!-- LIGHTBOX MODAL -->
+  <div id="lightbox-modal" class="hidden fixed inset-0 z-50 bg-inkCharcoal/95 backdrop-blur-md flex items-center justify-center p-4">
+    <div class="relative max-w-4xl w-full">
+      <button type="button" id="lightbox-close" class="absolute -top-12 right-0 text-white hover:text-vermilion-light p-2">
+        <i data-lucide="x" class="w-8 h-8"></i>
+      </button>
+      <img id="lightbox-img" src="" alt="Expanded View" class="w-full max-h-[80vh] object-contain rounded-2xl border border-vermilion/40">
+      <p id="lightbox-caption" class="text-white text-center font-heading text-xl mt-4"></p>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast" class="fixed bottom-6 right-6 z-50 hidden px-4 py-3 rounded-full bg-inkCharcoal border border-vermilion text-white text-xs font-semibold uppercase tracking-wider shadow-lg">
+    Email copied to clipboard
+  </div>
+
+  <!-- JAVASCRIPT -->
+  <script>
+    lucide.createIcons();
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    mobileMenu.querySelectorAll('a').forEach(l => l.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+
+    // Lightbox Functionality
+    const lightboxModal = document.getElementById('lightbox-modal');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxCaption = document.getElementById('lightbox-caption');
+    const lightboxClose = document.getElementById('lightbox-close');
+
+    document.querySelectorAll('.lightbox-trigger').forEach(trigger => {
+      trigger.addEventListener('click', () => {
+        lightboxImg.src = trigger.dataset.img;
+        lightboxCaption.textContent = trigger.dataset.title;
+        lightboxModal.classList.remove('hidden');
+      });
+    });
+
+    lightboxClose.addEventListener('click', () => lightboxModal.classList.add('hidden'));
+    lightboxModal.addEventListener('click', (e) => {
+      if (e.target === lightboxModal) lightboxModal.classList.add('hidden');
+    });
+
+    // Interactive Focus Tabs
+    const focusData = [
+      {
+        tag: 'Brand & Creative Direction',
+        title: 'Distinctive Identity & Modern Presentation',
+        desc: 'Crafting clear visual positioning, cohesive messaging, and adaptable brand assets designed for contemporary commercial environments.',
+        img: 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1000&q=85'
+      },
+      {
+        tag: 'Commercial & Venture Support',
+        title: 'Structured Execution Across Moving Initiatives',
+        desc: 'Supporting practical business development, operational coordination, and streamlined workflows from concept to delivery.',
+        img: 'https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1000&q=85'
+      },
+      {
+        tag: 'Client Advisory & Fulfillment',
+        title: 'Responsive Partnership & Dedicated Follow-Through',
+        desc: 'Direct communication, clear expectations, and reliable service tailored to individual client and partner goals.',
+        img: 'https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=1000&q=85'
+      }
+    ];
+
+    const focusTabs = document.querySelectorAll('.focus-tab');
+    const focusImg = document.getElementById('focus-img');
+    const focusTag = document.getElementById('focus-tag');
+    const focusTitle = document.getElementById('focus-title');
+    const focusDesc = document.getElementById('focus-desc');
+
+    focusTabs.forEach((tab, index) => {
+      tab.addEventListener('click', () => {
+        focusTabs.forEach(t => {
+          t.classList.remove('border-vermilion', 'bg-white', 'shadow-sm');
+          t.classList.add('border-inkCharcoal/15', 'bg-white/70');
+          t.querySelector('span').classList.remove('text-vermilion');
+          t.querySelector('span').classList.add('text-inkCharcoal/50');
+          t.querySelector('i').classList.remove('text-vermilion');
+          t.querySelector('i').classList.add('text-inkCharcoal/40');
+        });
+
+        tab.classList.remove('border-inkCharcoal/15', 'bg-white/70');
+        tab.classList.add('border-vermilion', 'bg-white', 'shadow-sm');
+        tab.querySelector('span').classList.add('text-vermilion');
+        tab.querySelector('i').classList.add('text-vermilion');
+
+        const data = focusData[index];
+        focusImg.src = data.img;
+        focusTag.textContent = data.tag;
+        focusTitle.textContent = data.title;
+        focusDesc.textContent = data.desc;
+      });
+    });
+
+    // Copy Email Toast
+    const copyEmailBtn = document.getElementById('copy-email-btn');
+    const toast = document.getElementById('toast');
+    copyEmailBtn.addEventListener('click', () => {
+      navigator.clipboard.writeText('contact@zabombofficial.org').then(() => {
+        toast.classList.remove('hidden');
+        setTimeout(() => toast.classList.add('hidden'), 2500);
+      });
+    });
+
+    // Inquiry Form Submission
+    const inquiryForm = document.getElementById('inquiry-form');
+    const formSuccess = document.getElementById('form-success');
+    const confirmName = document.getElementById('confirm-name');
+    const mailtoFallback = document.getElementById('mailto-fallback');
+
+    inquiryForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+
+      confirmName.textContent = name;
+      const subject = encodeURIComponent(`Inquiry from ${name} - ZABOMB OFFICIAL LLC`);
+      const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`);
+      mailtoFallback.href = `mailto:contact@zabombofficial.org?subject=${subject}&body=${body}`;
+
+      inquiryForm.classList.add('hidden');
+      formSuccess.classList.remove('hidden');
+    });
+  </script>
 </body>
 </html>
